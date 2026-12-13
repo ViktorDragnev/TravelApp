@@ -77,7 +77,6 @@ class MainActivity : ComponentActivity() {
                 val currentRoute =
                     navController.currentBackStackEntryAsState().value?.destination?.route
 
-                // Logged in -> main (login/register removed from back stack, back goes to initial screen)
                 val goToMain: () -> Unit = {
                     navController.navigate(BottomNavItem.MainScreen.route) {
                         popUpTo(BottomNavItem.InitialScreen.route)
@@ -85,7 +84,6 @@ class MainActivity : ComponentActivity() {
                     }
                 }
 
-                // Logged out -> login, with every account screen removed from the back stack
                 val goToLogin: () -> Unit = {
                     navController.navigate(LOGIN_ROUTE) {
                         popUpTo(BottomNavItem.InitialScreen.route)

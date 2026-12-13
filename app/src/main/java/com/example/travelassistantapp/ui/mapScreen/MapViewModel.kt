@@ -20,7 +20,7 @@ class MapViewModel(
 ) : ViewModel() {
 
     companion object {
-        private const val MIN_DISTANCE_METERS = 10_000f
+        private const val MIN_DISTANCE_METERS = 500f
     }
 
     val locations: StateFlow<List<LocationEntity>> =
